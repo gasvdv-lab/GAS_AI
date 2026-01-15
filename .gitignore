@@ -1,0 +1,5 @@
+venv/
+*.gguf
+*.whl
+__pycache__/
+*.pyc
